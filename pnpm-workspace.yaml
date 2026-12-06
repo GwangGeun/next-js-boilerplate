@@ -1,3 +1,8 @@
 allowBuilds:
   sharp: false
   unrs-resolver: false
+
+supportedArchitectures:
+  os: [current, darwin, linux]
+  cpu: [current, arm64]
+  libc: [current, glibc]
